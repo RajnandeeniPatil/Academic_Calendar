@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<h1 align="center">Interactive Academic Calendar</h1>
 
-## Getting Started
+<p align="center">
+  <a href="#features"><b>Features</b></a> ·
+  <a href="#user-roles">User roles</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#team">Team</a> ·
+  <a href="#project-links">Project links</a>
+</p>
 
-First, run the development server:
+An academic dashboard for managing timetables and classes, built with Next.js, React and TypeScript.
+
+## Features
+
+- 📅 **Timetable views:** week, day, month and lab timetable
+- ✅ **Class actions:** start, done, cancel, move and substitute
+- ⚠️ **Clash markers:** overlapping classes are flagged
+- 🖨️ **Export:** PDF / print
+
+## User roles
+
+| Role | Sections |
+|---|---|
+| Admin | Attendance, Timetable, Events, Audit, Exams, Upload, Colleges, Users, Reports |
+| HOD | Live today, Approvals, Substitutes, Syllabus, Attendance, Timetable, Events, Audit, Exams |
+| Professor | Personal teaching timetable and class actions |
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Team
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Yash · Sahil · Rajnandeeni · Vaishnavi
 
-## Learn More
+## Project links
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Notion project page](https://app.notion.com/p/78d15cd8451a829a9644014b831b8a72)
+- [Timetable UI task](https://app.notion.com/p/44415cd8451a81cc9a71fa0072e9557e)
