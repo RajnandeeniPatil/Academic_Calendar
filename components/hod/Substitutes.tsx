@@ -3,7 +3,7 @@ import { useState } from "react";
 import { PERIODS } from "@/lib/data";
 import { add, DAYS, sessions, uniq, useStore, weekday } from "@/lib/store";
 import type { Rec, Session } from "@/lib/types";
-import "./TeacherCalendar.css";
+import "../shared/TeacherCalendar.css";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 const YEARS = ["1st Year", "2nd Year", "3rd Year", "4th Year"];
