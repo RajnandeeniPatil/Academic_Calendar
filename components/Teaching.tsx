@@ -4,6 +4,7 @@ import { TERM, PERIODS } from "@/lib/data";
 import { add, clashes, DAYS, group, sessions, useStore, weekday } from "@/lib/store";
 import type { Change, Data, Rec, Session } from "@/lib/types";
 import { Table } from "./ui";
+import Approvals from "./Approvals";
 
 function apply(d: Data, s: Session, c: Change) {
   const r: Rec = (d.records[s.key] ??= { status: "Not marked" });
@@ -95,9 +96,7 @@ export default function Teaching({ tab }: { tab: string }) {
       if (c.action !== "Cancel" && sessions(data, next.on, next.on).some(o => clashes(next, o))) return alert("This now clashes. Reject it instead.");
       decide(s, true);
     };
-    return <Table head={["Class", "Faculty", "Request", "Decision"]} rows={l.map(s => [`${s.subject} · ${s.on} ${s.at}`, s.who,
-      [s.request!.action, s.request!.date, s.request!.start, s.request!.sub].filter(Boolean).join(" "),
-      <span key="d"><button onClick={() => approve(s)}>Approve</button><button onClick={() => decide(s, false)}>Reject</button></span>])} />;
+    return <Approvals list={l} onApprove={approve} onReject={s => decide(s, false)} />;
   }
   if (tab === "Substitutes") return <><h3>Classes in the next 7 days</h3>{cards(term.filter(s => s.on >= today && s.on <= add(today, 6)))}</>;
   return <Table head={["Subject", "Class", "Completed / planned", "Syllabus"]} rows={Object.values(group(term.filter(s => s.status !== "Cancelled"), s => s.subject + s.program)).map(v => {
