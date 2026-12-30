@@ -12,6 +12,7 @@ import {
 } from "@/lib/store";
 import type { Change, Data, Rec, Session } from "@/lib/types";
 import { Table } from "./ui";
+import Approvals from "./Approvals";
 import "./TeacherCalendar.css";
 
 const YEARS = ["1st Year", "2nd Year", "3rd Year", "4th Year"];
@@ -409,22 +410,7 @@ export default function Teaching({ tab }: { tab: string }) {
         return alert("This now clashes. Reject it instead.");
       decide(s, true);
     };
-    return (
-      <Table
-        head={["Class", "Faculty", "Request", "Decision"]}
-        rows={l.map((s) => [
-          `${s.subject} · ${s.on} ${s.at}`,
-          s.who,
-          [s.request!.action, s.request!.date, s.request!.start, s.request!.sub]
-            .filter(Boolean)
-            .join(" "),
-          <span key="d">
-            <button onClick={() => approve(s)}>Approve</button>
-            <button onClick={() => decide(s, false)}>Reject</button>
-          </span>,
-        ])}
-      />
-    );
+    return <Approvals list={l} onApprove={approve} onReject={s => decide(s, false)} />;
   }
   if (tab === "Substitutes")
     return (
