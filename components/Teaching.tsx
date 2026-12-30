@@ -1,17 +1,9 @@
 "use client";
 import { useState } from "react";
 import { TERM, PERIODS } from "@/lib/data";
-import {
-  add,
-  clashes,
-  DAYS,
-  group,
-  sessions,
-  useStore,
-  weekday,
-} from "@/lib/store";
+import { add, clashes, DAYS, sessions, useStore, weekday } from "@/lib/store";
 import type { Change, Data, Rec, Session } from "@/lib/types";
-import { Table } from "./ui";
+import Syllabus from "./Syllabus";
 import Approvals from "./Approvals";
 import "./TeacherCalendar.css";
 
@@ -412,33 +404,6 @@ export default function Teaching({ tab }: { tab: string }) {
     };
     return <Approvals list={l} onApprove={approve} onReject={s => decide(s, false)} />;
   }
-  if (tab === "Substitutes")
-    return (
-      <>
-        <h3>Classes in the next 7 days</h3>
-        {cards(term.filter((s) => s.on >= today && s.on <= add(today, 6)))}
-      </>
-    );
-  return (
-    <Table
-      head={["Subject", "Class", "Completed / planned", "Syllabus"]}
-      rows={Object.values(
-        group(
-          term.filter((s) => s.status !== "Cancelled"),
-          (s) => s.subject + s.program,
-        ),
-      ).map((v) => {
-        const done = v.filter((s) => s.status === "Completed").length;
-        return [
-          v[0].subject,
-          v[0].program,
-          `${done} / ${v.length}`,
-          <span key="p">
-            <progress value={done} max={v.length} />{" "}
-            {Math.round((100 * done) / v.length)}%
-          </span>,
-        ];
-      })}
-    />
-  );
+  if (tab === "Substitutes") return <><h3>Classes in the next 7 days</h3>{cards(term.filter(s => s.on >= today && s.on <= add(today, 6)))}</>;
+  return <Syllabus />;
 }
