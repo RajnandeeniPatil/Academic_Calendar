@@ -106,6 +106,7 @@ import TeacherCalendar from "@/components/TeacherCalendar";
 import Timetable from "@/components/Timetable";
 import { StoreProvider, useStore } from "@/lib/store";
 import type { Role } from "@/lib/types";
+import Substitutes from "@/components/Substitutes";
 
 const TABS: Record<Role, string[]> = {
   Admin: ["Attendance", "Timetable", "Events", "Audit", "Exams", "Upload", "Colleges", "Users", "Reports"],
@@ -129,6 +130,7 @@ function Dashboard() {
     <main key={user.name}>
       {tab === "Attendance" ? <Attendance /> : tab === "Timetable" ? <Timetable />
         : tab === "Calendar" ? <TeacherCalendar />
+        : tab === "Substitutes" ? <Substitutes />
         : ["Today", "Live today", "Approvals", "Substitutes", "Syllabus"].includes(tab) ? <Teaching key={tab} tab={tab} />
         : <Admin key={tab} tab={tab} />}
     </main>
