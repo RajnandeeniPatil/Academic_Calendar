@@ -4,7 +4,7 @@ import { useState } from "react";
 import { PERIODS, TERM } from "@/lib/data";
 import { add, clashes, DAYS, sessions, useStore, weekday } from "@/lib/store";
 import type { Change, Rec, Session } from "@/lib/types";
-import "./TeacherCalendar.css";
+import "../shared/TeacherCalendar.css";
 
 const VIEWS = ["Week", "Day", "Month", "Lab timetable"];
 const monday = (d: string) => add(d, -((weekday(d) + 6) % 7));
