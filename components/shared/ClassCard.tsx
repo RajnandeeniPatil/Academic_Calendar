@@ -25,7 +25,7 @@ export function ClassCard({
   clash?: boolean;
   fancy?: boolean; // card design used on Live today
 }) {
-  const { data, user, today, update } = useStore();
+  const { data, allData, user, today, update } = useStore();
   const [form, setForm] = useState("");
   const [a, setA] = useState("");
   const [b, setB] = useState("");
@@ -42,7 +42,7 @@ export function ClassCard({
     setA(f === "Move" ? s.on : "");
     setB(f === "Move" ? s.at : "");
   };
-  const sameDay = sessions(data, s.on, s.on);
+  const sameDay = sessions(allData, s.on, s.on);
   const free = data.users
     .filter(
       (u) =>
@@ -92,7 +92,7 @@ export function ClassCard({
         )
           return alert("Choose a working day in the term");
         if (
-          sessions(data, a, a).some((o) => clashes({ ...s, on: a, at: b }, o))
+          sessions(allData, a, a).some((o) => clashes({ ...s, on: a, at: b }, o))
         )
           return alert("Room, faculty or class is busy then");
       }
