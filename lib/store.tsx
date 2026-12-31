@@ -36,6 +36,7 @@ export {
 
 type Ctx = {
   data: Data;
+  allData: Data;
   user: User;
   today: string;
   setUser: (u: User) => void;
@@ -45,6 +46,23 @@ type Ctx = {
 };
 const Store = createContext<Ctx | null>(null);
 export const useStore = () => useContext(Store)!;
+
+/** An HOD only gets their own department. Rooms and calendar items are campus-wide. */
+function scope(d: Data, user: User): Data {
+  if (user.role !== "HOD") return d;
+  const slots = d.slots.filter((s) => s.school === user.school);
+  const users = d.users.filter((u) => u.school === user.school);
+  const ids = new Set(slots.map((s) => s.id));
+  const names = new Set(users.map((u) => u.name));
+  return {
+    ...d,
+    slots,
+    users,
+    records: Object.fromEntries(Object.entries(d.records).filter(([k]) => ids.has(k.split("|")[0]))),
+    audit: d.audit.filter((a) => names.has(a.by)),
+  };
+}
+
 const KEY = "academic-dashboard-v1";
 
 function loadStoredData(): Data {
@@ -118,7 +136,18 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   };
 
   return (
-    <Store.Provider value={{ data, user, setUser, update, replaceData, today: iso(new Date()), reset }}>
+    <Store.Provider
+      value={{
+        data: scope(data, user),
+        allData: data,
+        user,
+        setUser,
+        update,
+        replaceData,
+        today: iso(new Date()),
+        reset,
+      }}
+    >
       {children}
     </Store.Provider>
   );

@@ -58,7 +58,7 @@ type FormState = {
 };
 
 export default function Timetable() {
-  const { data, user, today, replaceData } = useStore();
+  const { data, allData, user, today, replaceData } = useStore();
   const isHod = user.role === "HOD" && Boolean(user.school);
 
   const [view, setView] = useState("Rooms");
@@ -115,6 +115,7 @@ export default function Timetable() {
   );
 
   const all = sessions(data, week, add(week, 5));
+  const campus = sessions(allData, week, add(week, 5));
   const rooms = data.rooms.filter(
     (r) => (!building || r.building === building) && (!room || r.code === room),
   );
@@ -131,7 +132,7 @@ export default function Timetable() {
       ? [oneDay]
       : week6.filter((d, i) => isHod || i < 5 || list.some((s) => s.on === d));
   const shown = list.filter((s) => days.includes(s.on));
-  const bad = shown.filter((s) => all.some((o) => clashes(s, o)));
+  const bad = shown.filter((s) => campus.some((o) => clashes(s, o)));
   const booked = new Set(shown.map((s) => s.on + s.at + s.room)).size;
   const capacity = days.length * PERIODS.length * rooms.length;
 
@@ -262,7 +263,7 @@ export default function Timetable() {
       teacher: form.teacher,
     };
 
-    const localErr = validateSlotSchedule(data, payloadSlot, editingId);
+    const localErr = validateSlotSchedule(allData, payloadSlot, editingId);
     if (localErr) {
       setFormError(localErr);
       return;
@@ -549,7 +550,7 @@ export default function Timetable() {
               rooms
                 .filter(
                   (r) =>
-                    !all.some(
+                    !campus.some(
                       (s) =>
                         s.status !== "Cancelled" &&
                         s.on === d &&

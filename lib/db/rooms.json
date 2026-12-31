@@ -1,0 +1,92 @@
+[
+  {
+    "id": "RM-001",
+    "campus_id": "CMP-001",
+    "code": "101",
+    "name": "MCA Lecture Hall",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-002",
+    "campus_id": "CMP-001",
+    "code": "105",
+    "name": "MCA Computer Lab",
+    "type": "Computer Lab",
+    "capacity": 40,
+    "building": "Main"
+  },
+  {
+    "id": "RM-003",
+    "campus_id": "CMP-001",
+    "code": "201",
+    "name": "MBA Seminar Hall",
+    "type": "Seminar Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-004",
+    "campus_id": "CMP-001",
+    "code": "102",
+    "name": "MCA Classroom 2",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-005",
+    "campus_id": "CMP-001",
+    "code": "103",
+    "name": "MCA Classroom 3",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-006",
+    "campus_id": "CMP-001",
+    "code": "104",
+    "name": "MCA Classroom 4",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-007",
+    "campus_id": "CMP-001",
+    "code": "106",
+    "name": "MCA Computer Lab 2",
+    "type": "Computer Lab",
+    "capacity": 40,
+    "building": "Main"
+  },
+  {
+    "id": "RM-008",
+    "campus_id": "CMP-001",
+    "code": "202",
+    "name": "MBA Classroom 2",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-009",
+    "campus_id": "CMP-001",
+    "code": "203",
+    "name": "MBA Classroom 3",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  },
+  {
+    "id": "RM-010",
+    "campus_id": "CMP-001",
+    "code": "204",
+    "name": "MBA Classroom 4",
+    "type": "Lecture Hall",
+    "capacity": 60,
+    "building": "Main"
+  }
+]

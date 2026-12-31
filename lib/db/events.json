@@ -1,0 +1,23 @@
+[
+  {
+    "id": "EVT-001",
+    "campus_id": "CMP-001",
+    "title": "Industry Expert Talk",
+    "event_date": "2027-01-15",
+    "info": "Seminar for MCA and MBA students"
+  },
+  {
+    "id": "EVT-002",
+    "campus_id": "CMP-001",
+    "title": "Annual Tech and Management Fest",
+    "event_date": "2027-02-12",
+    "info": "Campus-wide event"
+  },
+  {
+    "id": "EVT-003",
+    "campus_id": "CMP-001",
+    "title": "Placement Readiness Workshop",
+    "event_date": "2027-03-12",
+    "info": "Aptitude and interview practice"
+  }
+]
