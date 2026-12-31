@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HOL-001",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Republic Day",
+    "event_date": "2027-01-26",
+    "info": "National Holiday - DYPIMED (MCA & MBA)"
+  },
+  {
+    "id": "HOL-002",
+    "campus_id": "CMP-001",
+    "type": "exam",
+    "title": "Mid semester exam",
+    "event_date": "2027-02-15",
+    "info": "DYPIMED - MCA & MBA Departments"
+  },
+  {
+    "id": "HOL-003",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Chhatrapati Shivaji Maharaj Jayanti",
+    "event_date": "2027-02-19",
+    "info": "Maharashtra State Public Holiday"
+  },
+  {
+    "id": "HOL-004",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Maha Shivratri",
+    "event_date": "2027-03-06",
+    "info": "Public Holiday - Hindu Festival"
+  },
+  {
+    "id": "HOL-005",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Ramzan Id (Id-ul-Fitr)",
+    "event_date": "2027-03-10",
+    "info": "Public Holiday - Subject to moon sighting"
+  },
+  {
+    "id": "HOL-006",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Holi (Second Day)",
+    "event_date": "2027-03-22",
+    "info": "Public Holiday - Festival of Colors"
+  },
+  {
+    "id": "HOL-007",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Good Friday",
+    "event_date": "2027-03-26",
+    "info": "Public Holiday - Christian Observance"
+  },
+  {
+    "id": "HOL-008",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Gudi Padwa",
+    "event_date": "2027-04-07",
+    "info": "Maharashtra New Year - Public Holiday"
+  },
+  {
+    "id": "HOL-009",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Dr. Babasaheb Ambedkar Jayanti",
+    "event_date": "2027-04-14",
+    "info": "Public Holiday - Ambedkar Jayanti"
+  },
+  {
+    "id": "HOL-010",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Ram Navami",
+    "event_date": "2027-04-15",
+    "info": "Public Holiday - Hindu Festival"
+  },
+  {
+    "id": "HOL-011",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Mahavir Janma Kalyanak",
+    "event_date": "2027-04-19",
+    "info": "Public Holiday - Jain Festival"
+  },
+  {
+    "id": "HOL-012",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Maharashtra Day",
+    "event_date": "2027-05-01",
+    "info": "State Foundation Day - Maharashtra"
+  },
+  {
+    "id": "HOL-013",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Bakri Id (Id-ul-Zuha)",
+    "event_date": "2027-05-17",
+    "info": "Public Holiday - Subject to moon sighting"
+  },
+  {
+    "id": "HOL-014",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Buddha Purnima",
+    "event_date": "2027-05-20",
+    "info": "Public Holiday - Buddhist Observance"
+  },
+  {
+    "id": "HOL-015",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Muharram",
+    "event_date": "2027-06-16",
+    "info": "Public Holiday - Subject to moon sighting"
+  },
+  {
+    "id": "HOL-016",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Independence Day / Parsi New Year / Id-e-Milad",
+    "event_date": "2027-08-15",
+    "info": "National Holiday / Parsi New Year / Id-e-Milad"
+  },
+  {
+    "id": "HOL-017",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Ganesh Chaturthi",
+    "event_date": "2027-09-04",
+    "info": "Maharashtra Public Holiday - Ganesh Festival"
+  },
+  {
+    "id": "HOL-018",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Mahatma Gandhi Jayanti",
+    "event_date": "2027-10-02",
+    "info": "National Holiday - Gandhi Jayanti"
+  },
+  {
+    "id": "HOL-019",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Dussehra (Vijayadashami)",
+    "event_date": "2027-10-09",
+    "info": "Public Holiday - Vijayadashami"
+  },
+  {
+    "id": "HOL-020",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Diwali Amavasya (Lakshmi Pujan)",
+    "event_date": "2027-10-29",
+    "info": "Public Holiday - Diwali"
+  },
+  {
+    "id": "HOL-021",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Diwali (Bali Pratipada) / Bhaubeej",
+    "event_date": "2027-10-31",
+    "info": "Public Holiday - Diwali"
+  },
+  {
+    "id": "HOL-022",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Guru Nanak Jayanti",
+    "event_date": "2027-11-14",
+    "info": "Public Holiday - Sikh Observance"
+  },
+  {
+    "id": "HOL-023",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Christmas",
+    "event_date": "2027-12-25",
+    "info": "Public Holiday - Christmas Day"
+  },
+  {
+    "id": "HOL-024",
+    "campus_id": "CMP-001",
+    "type": "holiday",
+    "title": "Christmas",
+    "event_date": "2026-12-25",
+    "info": "Public Holiday - Christmas Day"
+  },
+  {
+    "id": "HOL-025",
+    "campus_id": "CMP-001",
+    "type": "exam",
+    "title": "Internal Assessment 1",
+    "event_date": "2027-01-18",
+    "info": "Sample date"
+  },
+  {
+    "id": "HOL-026",
+    "campus_id": "CMP-001",
+    "type": "exam",
+    "title": "Internal Assessment 2",
+    "event_date": "2027-03-01",
+    "info": "Sample date"
+  },
+  {
+    "id": "HOL-027",
+    "campus_id": "CMP-001",
+    "type": "exam",
+    "title": "End Semester Practical Exams",
+    "event_date": "2027-04-12",
+    "info": "Sample date"
+  },
+  {
+    "id": "HOL-028",
+    "campus_id": "CMP-001",
+    "type": "exam",
+    "title": "End Semester Theory Exams",
+    "event_date": "2027-04-20",
+    "info": "Sample date"
+  }
+]

@@ -60,7 +60,7 @@ const DEFAULT_UNIT_TITLES = [
   "Unit V: Revision, Assessment & Synthesis",
 ];
 
-const YEARS = ["1st Year", "2nd Year", "3rd Year", "4th Year"];
+const YEARS = ["1st Year", "2nd Year"];
 const DIVISIONS = Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i));
 
 function extractDivision(program: string): string | null {
@@ -78,6 +78,7 @@ function getDegreeInfo(program: string): { degree: string; totalYears: number } 
   if (/\bBA\b/i.test(program)) return { degree: "BA", totalYears: 3 };
   if (/\bBBA\b/i.test(program)) return { degree: "BBA", totalYears: 3 };
   if (/\bM\.Tech\b/i.test(program)) return { degree: "M.Tech", totalYears: 2 };
+  if (/\bMCA\b/i.test(program)) return { degree: "MCA", totalYears: 2 };
   if (/\bMBA\b/i.test(program)) return { degree: "MBA", totalYears: 2 };
   return { degree: program.split(" ")[0] || "Program", totalYears: 4 };
 }

@@ -5,8 +5,8 @@ import { DAYS, sessions, useStore, weekday } from "@/lib/store";
 import { ClassCard } from "../shared/ClassCard";
 import "../shared/TeacherCalendar.css";
 
-const YEARS = ["1st Year", "2nd Year", "3rd Year", "4th Year"];
-const DIVISIONS = [["A", "B", "C"], ["A", "B", "C", "D"], ["A", "B", "C", "D", "E"], ["A", "B", "C", "D"]];
+const YEARS = ["1st Year", "2nd Year"];
+const DIVISIONS = [["A", "B"], ["A", "B"]];
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 // Reads year and division from names like "B.Tech AIDS Sem III Div A"
 const yearOf = (program: string) =>

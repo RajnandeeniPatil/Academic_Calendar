@@ -1,0 +1,282 @@
+[
+  {
+    "id": "BSB-001",
+    "batch_id": "BAT-001",
+    "subject_id": "SUB-001",
+    "teacher_id": "USER-002",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-002",
+    "batch_id": "BAT-001",
+    "subject_id": "SUB-002",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-003",
+    "batch_id": "BAT-001",
+    "subject_id": "SUB-003",
+    "teacher_id": "USER-004",
+    "syllabus_hours_per_week": 2
+  },
+  {
+    "id": "BSB-004",
+    "batch_id": "BAT-001",
+    "subject_id": "SUB-009",
+    "teacher_id": "USER-007",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-005",
+    "batch_id": "BAT-001",
+    "subject_id": "SUB-010",
+    "teacher_id": "USER-007",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-006",
+    "batch_id": "BAT-002",
+    "subject_id": "SUB-004",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-007",
+    "batch_id": "BAT-002",
+    "subject_id": "SUB-005",
+    "teacher_id": "USER-004",
+    "syllabus_hours_per_week": 2
+  },
+  {
+    "id": "BSB-008",
+    "batch_id": "BAT-002",
+    "subject_id": "SUB-011",
+    "teacher_id": "USER-008",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-009",
+    "batch_id": "BAT-002",
+    "subject_id": "SUB-012",
+    "teacher_id": "USER-009",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-010",
+    "batch_id": "BAT-002",
+    "subject_id": "SUB-013",
+    "teacher_id": "USER-008",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-011",
+    "batch_id": "BAT-003",
+    "subject_id": "SUB-006",
+    "teacher_id": "USER-005",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-012",
+    "batch_id": "BAT-003",
+    "subject_id": "SUB-007",
+    "teacher_id": "USER-005",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-013",
+    "batch_id": "BAT-003",
+    "subject_id": "SUB-014",
+    "teacher_id": "USER-006",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-014",
+    "batch_id": "BAT-003",
+    "subject_id": "SUB-015",
+    "teacher_id": "USER-010",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-015",
+    "batch_id": "BAT-003",
+    "subject_id": "SUB-016",
+    "teacher_id": "USER-011",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-016",
+    "batch_id": "BAT-004",
+    "subject_id": "SUB-008",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-017",
+    "batch_id": "BAT-004",
+    "subject_id": "SUB-017",
+    "teacher_id": "USER-010",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-018",
+    "batch_id": "BAT-004",
+    "subject_id": "SUB-018",
+    "teacher_id": "USER-012",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-019",
+    "batch_id": "BAT-004",
+    "subject_id": "SUB-019",
+    "teacher_id": "USER-011",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-020",
+    "batch_id": "BAT-004",
+    "subject_id": "SUB-020",
+    "teacher_id": "USER-012",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-021",
+    "batch_id": "BAT-005",
+    "subject_id": "SUB-001",
+    "teacher_id": "USER-002",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-022",
+    "batch_id": "BAT-005",
+    "subject_id": "SUB-002",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-023",
+    "batch_id": "BAT-005",
+    "subject_id": "SUB-003",
+    "teacher_id": "USER-004",
+    "syllabus_hours_per_week": 2
+  },
+  {
+    "id": "BSB-024",
+    "batch_id": "BAT-005",
+    "subject_id": "SUB-009",
+    "teacher_id": "USER-007",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-025",
+    "batch_id": "BAT-005",
+    "subject_id": "SUB-010",
+    "teacher_id": "USER-007",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-026",
+    "batch_id": "BAT-006",
+    "subject_id": "SUB-004",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-027",
+    "batch_id": "BAT-006",
+    "subject_id": "SUB-005",
+    "teacher_id": "USER-004",
+    "syllabus_hours_per_week": 2
+  },
+  {
+    "id": "BSB-028",
+    "batch_id": "BAT-006",
+    "subject_id": "SUB-011",
+    "teacher_id": "USER-008",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-029",
+    "batch_id": "BAT-006",
+    "subject_id": "SUB-012",
+    "teacher_id": "USER-009",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-030",
+    "batch_id": "BAT-006",
+    "subject_id": "SUB-013",
+    "teacher_id": "USER-008",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-031",
+    "batch_id": "BAT-007",
+    "subject_id": "SUB-006",
+    "teacher_id": "USER-005",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-032",
+    "batch_id": "BAT-007",
+    "subject_id": "SUB-007",
+    "teacher_id": "USER-005",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-033",
+    "batch_id": "BAT-007",
+    "subject_id": "SUB-014",
+    "teacher_id": "USER-006",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-034",
+    "batch_id": "BAT-007",
+    "subject_id": "SUB-015",
+    "teacher_id": "USER-010",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-035",
+    "batch_id": "BAT-007",
+    "subject_id": "SUB-016",
+    "teacher_id": "USER-011",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-036",
+    "batch_id": "BAT-008",
+    "subject_id": "SUB-008",
+    "teacher_id": "USER-003",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-037",
+    "batch_id": "BAT-008",
+    "subject_id": "SUB-017",
+    "teacher_id": "USER-010",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-038",
+    "batch_id": "BAT-008",
+    "subject_id": "SUB-018",
+    "teacher_id": "USER-012",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-039",
+    "batch_id": "BAT-008",
+    "subject_id": "SUB-019",
+    "teacher_id": "USER-011",
+    "syllabus_hours_per_week": 3
+  },
+  {
+    "id": "BSB-040",
+    "batch_id": "BAT-008",
+    "subject_id": "SUB-020",
+    "teacher_id": "USER-012",
+    "syllabus_hours_per_week": 3
+  }
+]
