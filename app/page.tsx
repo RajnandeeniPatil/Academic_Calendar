@@ -18,7 +18,7 @@ const TABS: Record<Role, string[]> = {
 };
 
 function Dashboard() {
-  const { data, user, setUser } = useStore();
+  const { allData, user, setUser } = useStore();
   const [picked, setTab] = useState("");
   const tabs = TABS[user.role];
   const tab = tabs.includes(picked) ? picked : tabs[0];
@@ -26,8 +26,8 @@ function Dashboard() {
     <header>
       <h1>Academic Dashboard</h1>
       <nav>{tabs.map(t => <button key={t} className={t === tab ? "on" : ""} onClick={() => setTab(t)}>{t}</button>)}</nav>
-      <select aria-label="View as" value={user.name} onChange={e => setUser(data.users.find(u => u.name === e.target.value)!)}>
-        {data.users.map(u => <option key={u.name} value={u.name}>{u.name} ({u.role})</option>)}
+      <select aria-label="View as" value={user.name} onChange={e => setUser(allData.users.find(u => u.name === e.target.value)!)}>
+        {allData.users.map(u => <option key={u.name} value={u.name}>{u.name} ({u.role})</option>)}
       </select>
     </header>
     <main key={user.name}>

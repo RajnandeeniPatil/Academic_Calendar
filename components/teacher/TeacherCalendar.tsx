@@ -209,7 +209,7 @@ export default function TeacherCalendar() {
               <label>Teacher
                 <select value={form.sub} onChange={(e) => setForm({ ...form, sub: e.target.value })}>
                   <option value="">Choose…</option>
-                  {data.users.filter((u) => u.role === "Professor" && u.name !== edit.s.who && !busyAt(edit.s.on, edit.s.at).some((o) => o.who === u.name)).map((u) => <option key={u.name}>{u.name}</option>)}
+                  {data.users.filter((u) => u.role === "Professor" && u.school === edit.s.school && u.name !== edit.s.who && !busyAt(edit.s.on, edit.s.at).some((o) => o.who === u.name)).map((u) => <option key={u.name}>{u.name}</option>)}
                 </select>
               </label>
             )}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "USER-001",
+    "name": "Central Admin",
+    "role": "Admin",
+    "department_id": null,
+    "is_active": true
+  },
+  {
+    "id": "USER-002",
+    "name": "Dr. Ashwini Chavhan",
+    "role": "HOD",
+    "department_id": "DEP-001",
+    "email": "ashwini.chavhan@dypimed.edu.in",
+    "is_active": true
+  },
+  {
+    "id": "USER-003",
+    "name": "Prof. C. N. Reddy",
+    "role": "Professor",
+    "department_id": "DEP-001",
+    "email": "cn.reddy@dypimed.edu.in",
+    "is_active": true
+  },
+  {
+    "id": "USER-004",
+    "name": "Prof. Shruti Jadhav",
+    "role": "Professor",
+    "department_id": "DEP-001",
+    "email": "shruti.jadhav@dypimed.edu.in",
+    "is_active": true
+  },
+  {
+    "id": "USER-005",
+    "name": "Prof. Rajesh Kulkarni",
+    "role": "Professor",
+    "department_id": "DEP-002",
+    "email": "rajesh.kulkarni@dypimed.edu.in",
+    "is_active": true
+  },
+  {
+    "id": "USER-006",
+    "name": "Dr. Sneha Patil",
+    "role": "HOD",
+    "department_id": "DEP-002",
+    "is_active": true
+  },
+  {
+    "id": "USER-007",
+    "name": "Prof. Amit Joshi",
+    "role": "Professor",
+    "department_id": "DEP-001",
+    "is_active": true
+  },
+  {
+    "id": "USER-008",
+    "name": "Prof. Neha Kale",
+    "role": "Professor",
+    "department_id": "DEP-001",
+    "is_active": true
+  },
+  {
+    "id": "USER-009",
+    "name": "Prof. Rahul More",
+    "role": "Professor",
+    "department_id": "DEP-001",
+    "is_active": true
+  },
+  {
+    "id": "USER-010",
+    "name": "Prof. Pooja Shah",
+    "role": "Professor",
+    "department_id": "DEP-002",
+    "is_active": true
+  },
+  {
+    "id": "USER-011",
+    "name": "Prof. Vikas Pawar",
+    "role": "Professor",
+    "department_id": "DEP-002",
+    "is_active": true
+  },
+  {
+    "id": "USER-012",
+    "name": "Prof. Meera Nair",
+    "role": "Professor",
+    "department_id": "DEP-002",
+    "is_active": true
+  }
+]

@@ -1,0 +1,1281 @@
+[
+  {
+    "slot_id": "SLT-001",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 39,
+    "total": 40,
+    "topic": "PYL Unit 1"
+  },
+  {
+    "slot_id": "SLT-002",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "ML Unit 1"
+  },
+  {
+    "slot_id": "SLT-003",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "OB Unit 1"
+  },
+  {
+    "slot_id": "SLT-004",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "OM Unit 1"
+  },
+  {
+    "slot_id": "SLT-005",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "CN Unit 1"
+  },
+  {
+    "slot_id": "SLT-006",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "ST Unit 1"
+  },
+  {
+    "slot_id": "SLT-007",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-008",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "BA Unit 1"
+  },
+  {
+    "slot_id": "SLT-009",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 40,
+    "total": 40,
+    "topic": "PYL Unit 1"
+  },
+  {
+    "slot_id": "SLT-010",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "CC Unit 1"
+  },
+  {
+    "slot_id": "SLT-011",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-012",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "DM Unit 1"
+  },
+  {
+    "slot_id": "SLT-013",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "OS Unit 1"
+  },
+  {
+    "slot_id": "SLT-014",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "IS Unit 1"
+  },
+  {
+    "slot_id": "SLT-015",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "AFM Unit 1"
+  },
+  {
+    "slot_id": "SLT-016",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "SM Unit 1"
+  },
+  {
+    "slot_id": "SLT-017",
+    "class_date": "2026-12-21",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-018",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "HRM Unit 1"
+  },
+  {
+    "slot_id": "SLT-019",
+    "class_date": "2026-12-21",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "OM Unit 1"
+  },
+  {
+    "slot_id": "SLT-020",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "OS Unit 1"
+  },
+  {
+    "slot_id": "SLT-021",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "ST Unit 1"
+  },
+  {
+    "slot_id": "SLT-022",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "OB Unit 1"
+  },
+  {
+    "slot_id": "SLT-023",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "DM Unit 1"
+  },
+  {
+    "slot_id": "SLT-024",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 34,
+    "total": 40,
+    "topic": "PYL Unit 1"
+  },
+  {
+    "slot_id": "SLT-025",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "ML Unit 1"
+  },
+  {
+    "slot_id": "SLT-026",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-027",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "BA Unit 1"
+  },
+  {
+    "slot_id": "SLT-028",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "CN Unit 1"
+  },
+  {
+    "slot_id": "SLT-029",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "ML Unit 1"
+  },
+  {
+    "slot_id": "SLT-030",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-031",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "BA Unit 1"
+  },
+  {
+    "slot_id": "SLT-032",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 35,
+    "total": 40,
+    "topic": "PYL Unit 1"
+  },
+  {
+    "slot_id": "SLT-033",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "ST Unit 1"
+  },
+  {
+    "slot_id": "SLT-034",
+    "class_date": "2026-12-22",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-035",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "SM Unit 1"
+  },
+  {
+    "slot_id": "SLT-036",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "ME Unit 1"
+  },
+  {
+    "slot_id": "SLT-037",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "HRM Unit 1"
+  },
+  {
+    "slot_id": "SLT-038",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "DBMS Unit 1"
+  },
+  {
+    "slot_id": "SLT-039",
+    "class_date": "2026-12-22",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "OM Unit 1"
+  },
+  {
+    "slot_id": "SLT-040",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "CN Unit 1"
+  },
+  {
+    "slot_id": "SLT-041",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "ML Unit 1"
+  },
+  {
+    "slot_id": "SLT-042",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "OB Unit 1"
+  },
+  {
+    "slot_id": "SLT-043",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "SM Unit 1"
+  },
+  {
+    "slot_id": "SLT-044",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "DSA Unit 1"
+  },
+  {
+    "slot_id": "SLT-045",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "CC Unit 1"
+  },
+  {
+    "slot_id": "SLT-046",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-047",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "HRM Unit 1"
+  },
+  {
+    "slot_id": "SLT-048",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "DSA Unit 1"
+  },
+  {
+    "slot_id": "SLT-049",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "IS Unit 1"
+  },
+  {
+    "slot_id": "SLT-050",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "FM Unit 1"
+  },
+  {
+    "slot_id": "SLT-051",
+    "class_date": "2026-12-23",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-052",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "OS Unit 1"
+  },
+  {
+    "slot_id": "SLT-053",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "ML Unit 1"
+  },
+  {
+    "slot_id": "SLT-054",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "AFM Unit 1"
+  },
+  {
+    "slot_id": "SLT-055",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "SM Unit 1"
+  },
+  {
+    "slot_id": "SLT-056",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "CC Unit 1"
+  },
+  {
+    "slot_id": "SLT-057",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "ME Unit 1"
+  },
+  {
+    "slot_id": "SLT-058",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "HRM Unit 1"
+  },
+  {
+    "slot_id": "SLT-059",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "IS Unit 1"
+  },
+  {
+    "slot_id": "SLT-060",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "MM Unit 1"
+  },
+  {
+    "slot_id": "SLT-061",
+    "class_date": "2026-12-23",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "DBMS Unit 1"
+  },
+  {
+    "slot_id": "SLT-062",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "OS Unit 1"
+  },
+  {
+    "slot_id": "SLT-063",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 40,
+    "total": 40,
+    "topic": "FSWL Unit 1"
+  },
+  {
+    "slot_id": "SLT-064",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "MM Unit 1"
+  },
+  {
+    "slot_id": "SLT-065",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "OM Unit 1"
+  },
+  {
+    "slot_id": "SLT-066",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "DSA Unit 1"
+  },
+  {
+    "slot_id": "SLT-067",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "ST Unit 1"
+  },
+  {
+    "slot_id": "SLT-068",
+    "class_date": "2026-12-24",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-069",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "BA Unit 1"
+  },
+  {
+    "slot_id": "SLT-070",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "DSA Unit 1"
+  },
+  {
+    "slot_id": "SLT-071",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 32,
+    "total": 40,
+    "topic": "FSWL Unit 1"
+  },
+  {
+    "slot_id": "SLT-072",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "AFM Unit 1"
+  },
+  {
+    "slot_id": "SLT-073",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "OS Unit 1"
+  },
+  {
+    "slot_id": "SLT-074",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "CC Unit 1"
+  },
+  {
+    "slot_id": "SLT-075",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "ME Unit 1"
+  },
+  {
+    "slot_id": "SLT-076",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "DM Unit 1"
+  },
+  {
+    "slot_id": "SLT-077",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "IS Unit 1"
+  },
+  {
+    "slot_id": "SLT-078",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "SM Unit 1"
+  },
+  {
+    "slot_id": "SLT-079",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "DBMS Unit 1"
+  },
+  {
+    "slot_id": "SLT-080",
+    "class_date": "2026-12-24",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "MM Unit 1"
+  },
+  {
+    "slot_id": "SLT-099",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "OS Unit 2"
+  },
+  {
+    "slot_id": "SLT-100",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "ST Unit 2"
+  },
+  {
+    "slot_id": "SLT-101",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "MM Unit 2"
+  },
+  {
+    "slot_id": "SLT-102",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "OM Unit 2"
+  },
+  {
+    "slot_id": "SLT-103",
+    "class_date": "2026-12-26",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-104",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "CC Unit 2"
+  },
+  {
+    "slot_id": "SLT-105",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "OB Unit 2"
+  },
+  {
+    "slot_id": "SLT-106",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "HRM Unit 2"
+  },
+  {
+    "slot_id": "SLT-107",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "DBMS Unit 2"
+  },
+  {
+    "slot_id": "SLT-108",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "IS Unit 2"
+  },
+  {
+    "slot_id": "SLT-109",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "AFM Unit 2"
+  },
+  {
+    "slot_id": "SLT-110",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "CN Unit 2"
+  },
+  {
+    "slot_id": "SLT-111",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-112",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "ME Unit 2"
+  },
+  {
+    "slot_id": "SLT-113",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "DM Unit 2"
+  },
+  {
+    "slot_id": "SLT-114",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "SM Unit 2"
+  },
+  {
+    "slot_id": "SLT-115",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "IS Unit 2"
+  },
+  {
+    "slot_id": "SLT-116",
+    "class_date": "2026-12-26",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "OM Unit 2"
+  },
+  {
+    "slot_id": "SLT-001",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 40,
+    "total": 40,
+    "topic": "PYL Unit 2"
+  },
+  {
+    "slot_id": "SLT-002",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-003",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "OB Unit 2"
+  },
+  {
+    "slot_id": "SLT-004",
+    "class_date": "2026-12-28",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-005",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "CN Unit 2"
+  },
+  {
+    "slot_id": "SLT-006",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "ST Unit 2"
+  },
+  {
+    "slot_id": "SLT-007",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-008",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "BA Unit 2"
+  },
+  {
+    "slot_id": "SLT-009",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 32,
+    "total": 40,
+    "topic": "PYL Unit 2"
+  },
+  {
+    "slot_id": "SLT-010",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "CC Unit 2"
+  },
+  {
+    "slot_id": "SLT-011",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-012",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "DM Unit 2"
+  },
+  {
+    "slot_id": "SLT-013",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "OS Unit 2"
+  },
+  {
+    "slot_id": "SLT-014",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "IS Unit 2"
+  },
+  {
+    "slot_id": "SLT-015",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "AFM Unit 2"
+  },
+  {
+    "slot_id": "SLT-016",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "SM Unit 2"
+  },
+  {
+    "slot_id": "SLT-017",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "ME Unit 2"
+  },
+  {
+    "slot_id": "SLT-018",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "HRM Unit 2"
+  },
+  {
+    "slot_id": "SLT-019",
+    "class_date": "2026-12-28",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "OM Unit 2"
+  },
+  {
+    "slot_id": "SLT-020",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "OS Unit 2"
+  },
+  {
+    "slot_id": "SLT-021",
+    "class_date": "2026-12-29",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-022",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "OB Unit 2"
+  },
+  {
+    "slot_id": "SLT-023",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "DM Unit 2"
+  },
+  {
+    "slot_id": "SLT-024",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 35,
+    "total": 40,
+    "topic": "PYL Unit 2"
+  },
+  {
+    "slot_id": "SLT-025",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-026",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-027",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "BA Unit 2"
+  },
+  {
+    "slot_id": "SLT-028",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "CN Unit 2"
+  },
+  {
+    "slot_id": "SLT-029",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-030",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-031",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "BA Unit 2"
+  },
+  {
+    "slot_id": "SLT-032",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 36,
+    "total": 40,
+    "topic": "PYL Unit 2"
+  },
+  {
+    "slot_id": "SLT-033",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "ST Unit 2"
+  },
+  {
+    "slot_id": "SLT-034",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "AFM Unit 2"
+  },
+  {
+    "slot_id": "SLT-035",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "SM Unit 2"
+  },
+  {
+    "slot_id": "SLT-036",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "ME Unit 2"
+  },
+  {
+    "slot_id": "SLT-037",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "HRM Unit 2"
+  },
+  {
+    "slot_id": "SLT-038",
+    "class_date": "2026-12-29",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-039",
+    "class_date": "2026-12-29",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "OM Unit 2"
+  },
+  {
+    "slot_id": "SLT-040",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "CN Unit 2"
+  },
+  {
+    "slot_id": "SLT-041",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-042",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "OB Unit 2"
+  },
+  {
+    "slot_id": "SLT-043",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "SM Unit 2"
+  },
+  {
+    "slot_id": "SLT-044",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "DSA Unit 2"
+  },
+  {
+    "slot_id": "SLT-045",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "CC Unit 2"
+  },
+  {
+    "slot_id": "SLT-046",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 60,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-047",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "HRM Unit 2"
+  },
+  {
+    "slot_id": "SLT-048",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "DSA Unit 2"
+  },
+  {
+    "slot_id": "SLT-049",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "IS Unit 2"
+  },
+  {
+    "slot_id": "SLT-050",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "FM Unit 2"
+  },
+  {
+    "slot_id": "SLT-051",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "BA Unit 2"
+  },
+  {
+    "slot_id": "SLT-052",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "OS Unit 2"
+  },
+  {
+    "slot_id": "SLT-053",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 53,
+    "total": 60,
+    "topic": "ML Unit 2"
+  },
+  {
+    "slot_id": "SLT-054",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 52,
+    "total": 60,
+    "topic": "AFM Unit 2"
+  },
+  {
+    "slot_id": "SLT-055",
+    "class_date": "2026-12-30",
+    "status": "Cancelled"
+  },
+  {
+    "slot_id": "SLT-056",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 59,
+    "total": 60,
+    "topic": "CC Unit 2"
+  },
+  {
+    "slot_id": "SLT-057",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 58,
+    "total": 60,
+    "topic": "ME Unit 2"
+  },
+  {
+    "slot_id": "SLT-058",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 57,
+    "total": 60,
+    "topic": "HRM Unit 2"
+  },
+  {
+    "slot_id": "SLT-059",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 56,
+    "total": 60,
+    "topic": "IS Unit 2"
+  },
+  {
+    "slot_id": "SLT-060",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 55,
+    "total": 60,
+    "topic": "MM Unit 2"
+  },
+  {
+    "slot_id": "SLT-061",
+    "class_date": "2026-12-30",
+    "status": "Completed",
+    "present": 54,
+    "total": 60,
+    "topic": "DBMS Unit 2"
+  },
+  {
+    "slot_id": "SLT-010",
+    "class_date": "2027-01-04",
+    "status": "Not marked",
+    "request": {
+      "action": "Sub",
+      "substitute_id": "USER-009"
+    }
+  },
+  {
+    "slot_id": "SLT-020",
+    "class_date": "2027-01-05",
+    "status": "Not marked",
+    "request": {
+      "action": "Cancel"
+    }
+  },
+  {
+    "slot_id": "SLT-042",
+    "class_date": "2027-01-06",
+    "status": "Not marked",
+    "request": {
+      "action": "Sub",
+      "substitute_id": "USER-011"
+    }
+  },
+  {
+    "slot_id": "SLT-064",
+    "class_date": "2027-01-07",
+    "status": "Not marked",
+    "request": {
+      "action": "Cancel"
+    }
+  }
+]
