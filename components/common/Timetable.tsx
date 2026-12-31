@@ -14,7 +14,7 @@ import {
   validateSlotSchedule,
   weekday,
 } from "@/lib/store";
-import type { Data, Session, Slot } from "@/lib/types";
+import type { Session, Slot } from "@/lib/types";
 import { ClassCard } from "../shared/ClassCard";
 import { Select, Table, Tabs } from "../shared/ui";
 import "./Timetable.css";
@@ -58,7 +58,7 @@ type FormState = {
 };
 
 export default function Timetable() {
-  const { data, allData, user, today, replaceData } = useStore();
+  const { data, allData, user, today, update } = useStore();
   const isHod = user.role === "HOD" && Boolean(user.school);
 
   const [view, setView] = useState("Rooms");
@@ -246,12 +246,11 @@ export default function Timetable() {
     }
   };
 
-  const handleSave = async () => {
+  const handleSave = () => {
     if (!form || !modal || modal.mode === "view" || saving) return;
     const editingId = modal.mode === "edit" ? modal.slot.id : undefined;
 
-    const payloadSlot = {
-      ...(editingId ? { id: editingId } : {}),
+    const payloadSlot: Omit<Slot, "id"> = {
       school: user.school,
       program: form.program,
       subject: form.subject,
@@ -264,69 +263,60 @@ export default function Timetable() {
       teacher: form.teacher,
     };
 
-    const localErr = validateSlotSchedule(allData, payloadSlot, editingId);
-    if (localErr) {
-      setFormError(localErr);
+    const err = validateSlotSchedule(allData, payloadSlot, editingId);
+    if (err) {
+      setFormError(err);
       return;
     }
 
     setSaving(true);
     setFormError("");
-    try {
-      const res = await fetch("/api/timetable", {
-        method: modal.mode === "create" ? "POST" : "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slot: payloadSlot, by: user.name }),
-      });
-      const json = (await res.json()) as {
-        ok?: boolean;
-        error?: string;
-        slot?: Slot;
-        data?: Data;
-      };
-      if (!res.ok || !json.data || !json.slot) {
-        setFormError(json.error || "Could not save lecture. Please try again.");
-        setSaving(false);
-        return;
-      }
+    const whenLabel = payloadSlot.date
+      ? `${payloadSlot.date} (${DAYS[payloadSlot.day]})`
+      : `${DAYS[payloadSlot.day]} (weekly)`;
 
-      replaceData(json.data);
-      syncGridFiltersAfterSave(json.slot);
-      const whenLabel = json.slot.date
-        ? `${json.slot.date} (${DAYS[json.slot.day]})`
-        : `${DAYS[json.slot.day]} (weekly)`;
-      setFeedback(
-        `${modal.mode === "create" ? "Scheduled" : "Updated"} ${json.slot.subject} on ${whenLabel} at ${json.slot.start}–${json.slot.end}.`,
+    if (modal.mode === "create") {
+      const newSlot: Slot = {
+        id: `s-${crypto.randomUUID().slice(0, 8)}`,
+        ...payloadSlot,
+      };
+      update(
+        `Scheduled ${newSlot.subject} (${newSlot.program}), ${whenLabel} ${newSlot.start}–${newSlot.end}`,
+        (d) => {
+          d.slots.push(newSlot);
+        },
       );
-      closeModal();
-    } catch {
-      setFormError("Network error while saving lecture to the server.");
-      setSaving(false);
+      syncGridFiltersAfterSave(newSlot);
+      setFeedback(`Scheduled ${newSlot.subject} on ${whenLabel} at ${newSlot.start}–${newSlot.end}.`);
+    } else {
+      const updatedSlot: Slot = {
+        id: modal.slot.id,
+        ...payloadSlot,
+      };
+      update(
+        `Updated ${updatedSlot.subject} (${updatedSlot.program}), ${whenLabel} ${updatedSlot.start}–${updatedSlot.end}`,
+        (d) => {
+          d.slots = d.slots.map((s) => (s.id === updatedSlot.id ? updatedSlot : s));
+        },
+      );
+      syncGridFiltersAfterSave(updatedSlot);
+      setFeedback(`Updated ${updatedSlot.subject} on ${whenLabel} at ${updatedSlot.start}–${updatedSlot.end}.`);
     }
+    closeModal();
   };
 
-  const handleDelete = async (slot: Slot) => {
+  const handleDelete = (slot: Slot) => {
     if (saving) return;
     setSaving(true);
-    setFormError("");
-    try {
-      const params = new URLSearchParams({ id: slot.id, by: user.name });
-      const res = await fetch(`/api/timetable?${params.toString()}`, {
-        method: "DELETE",
-      });
-      const json = (await res.json()) as { ok?: boolean; error?: string; data?: Data };
-      if (!res.ok || !json.data) {
-        setFormError(json.error || "Could not delete lecture.");
-        setSaving(false);
-        return;
-      }
-      replaceData(json.data);
-      setFeedback(`Removed ${slot.subject} from ${slot.date ?? DAYS[slot.day]} ${slot.start}.`);
-      closeModal();
-    } catch {
-      setFormError("Network error while deleting lecture.");
-      setSaving(false);
-    }
+    const whenLabel = slot.date ? `${slot.date} (${DAYS[slot.day]})` : DAYS[slot.day];
+    update(`Deleted ${slot.subject} (${slot.program}), ${whenLabel} ${slot.start}`, (d) => {
+      d.slots = d.slots.filter((s) => s.id !== slot.id);
+      Object.keys(d.records)
+        .filter((k) => k.startsWith(slot.id + "|"))
+        .forEach((k) => delete d.records[k]);
+    });
+    setFeedback(`Removed ${slot.subject} from ${slot.date ?? DAYS[slot.day]} ${slot.start}.`);
+    closeModal();
   };
 
   const freeRoomsAt = (d: string, p: string) => {
