@@ -793,3 +793,146 @@
   gap: 10px;
   font-size: 14px;
 }
+
+/* Shared modal & inline table actions matching Syllabus surface tokens */
+.syl-badge.info {
+  background: #eef0ff;
+  color: #1b2559;
+}
+
+.syl-dot.info {
+  background: #1b2559;
+}
+
+.syl-row-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.syl-btn-sm {
+  padding: 5px 10px;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.syl-btn-danger {
+  border-color: #fecdd3;
+  background: #fff1f2;
+  color: #93000a;
+}
+
+.syl-btn-danger:hover:not(:disabled) {
+  background: #ffe4e6;
+}
+
+.syl-modal-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(27, 27, 31, 0.32);
+}
+
+.syl-modal {
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #d5d7e2;
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+  display: flex;
+  flex-direction: column;
+  color: #1b1b1f;
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+}
+
+.syl-modal * {
+  box-sizing: border-box;
+}
+
+.syl-modal button,
+.syl-modal input,
+.syl-modal select,
+.syl-modal textarea {
+  margin: 0;
+  font: inherit;
+}
+
+.syl-modal-body {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.syl-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 540px) {
+  .syl-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.syl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.syl-field label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  color: #45464f;
+}
+
+.syl-field input,
+.syl-field select,
+.syl-field textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d5d7e2;
+  background: #ffffff;
+  color: #1b1b1f;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.syl-field input:focus,
+.syl-field select:focus,
+.syl-field textarea:focus {
+  outline: none;
+  border-color: #030e44;
+  box-shadow: 0 0 0 1px #030e44;
+}
+
+.syl-form-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #ffdad6;
+  color: #93000a;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.syl-detail-box {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #d5d7e2;
+  background: #f8f9fc;
+  font-size: 14px;
+  line-height: 20px;
+  color: #1b1b1f;
+}
