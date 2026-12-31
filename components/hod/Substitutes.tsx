@@ -1,7 +1,7 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { PERIODS } from "@/lib/data";
-import { add, DAYS, sessions, uniq, useStore, weekday } from "@/lib/store";
+import { add, DAYS, iso, sessions, uniq, useStore, weekday } from "@/lib/store";
 import type { Rec, Session } from "@/lib/types";
 import "../shared/TeacherCalendar.css";
 
@@ -10,12 +10,21 @@ const YEARS = ["1st Year", "2nd Year"];
 // "B.Tech AIDS Sem V Div A" -> 3rd Year, Division A
 const yearOf = (p: string) => YEARS[Math.floor(ROMAN.indexOf(p.match(/Sem ([IVX]+)/)?.[1] ?? "") / 2)];
 const divOf = (p: string) => p.match(/Div ([A-Z])/)?.[1];
+// A class is locked from the minute it starts
+const hasStarted = (s: Session, now: Date) => `${s.on}T${s.at}` <= `${iso(now)}T${now.toTimeString().slice(0, 5)}`;
 
 export default function Substitutes() {
   const { data, allData, user, today, update } = useStore();
   const [date, setDate] = useState(weekday(today) === 0 ? add(today, 1) : today);
   const [year, setYear] = useState("");
   const [div, setDiv] = useState("");
+  // The change waiting for Yes / No. An empty sub means "remove the substitute".
+  const [pending, setPending] = useState<{ key: string; sub?: string } | null>(null);
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 15000);
+    return () => clearInterval(timer);
+  }, []);
 
   // Monday to Saturday of this week (next week if today is Sunday)
   const monday = add(today, weekday(today) === 0 ? 1 : 1 - weekday(today));
@@ -28,11 +37,45 @@ export default function Substitutes() {
     update(`${text}: ${s.subject}, ${s.on} ${s.at}`, (d) => {
       d.records[s.key] = { ...(d.records[s.key] ?? { status: "Not marked" }), ...change };
     });
+  // Checked again on click, because the class may have started while the page was open
+  const locked = (s: Session) => {
+    if (!hasStarted(s, new Date())) return false;
+    setNow(new Date());
+    setPending(null);
+    alert("This class time has passed. No changes can be made.");
+    return true;
+  };
   const free = (s: Session) =>
-    data.users.filter((u) => u.role === "Professor" && u.name !== s.who && !sessions(allData, date, date).some((o) => o.at === s.at && o.who === u.name && o.status !== "Cancelled"));
+    data.users.filter((u) => u.role === "Professor" && u.name !== s.who && u.name !== s.teacher && !sessions(allData, date, date).some((o) => o.at === s.at && o.who === u.name && o.status !== "Cancelled"));
 
   const card = (s: Session) => {
     const asked = s.request?.action === "Sub" ? s.request.sub : undefined;
+    const past = hasStarted(s, now);
+    const open = s.status === "Not marked" && !past;
+    const confirming = pending?.key === s.key ? pending : null;
+
+    const accept = () => {
+      if (locked(s) || !asked) return;
+      // The requested teacher may already be the current substitute
+      if (asked !== s.sub && !free(s).some((u) => u.name === asked)) return alert("That teacher is not free. Reject the request.");
+      save(s, "Substitute accepted", { sub: asked, request: undefined });
+    };
+    const reject = () => {
+      if (locked(s)) return;
+      save(s, "Substitute rejected", { request: undefined });
+    };
+    const yes = () => {
+      if (!confirming || locked(s)) return;
+      const { sub } = confirming;
+      if (sub && !free(s).some((u) => u.name === sub)) {
+        setPending(null);
+        return alert("That teacher is now busy. Choose someone else.");
+      }
+      const text = !sub ? "Substitute removed" : s.sub ? `Substitute changed from ${s.sub} to ${sub}` : `Substitute ${sub} assigned`;
+      save(s, text, { sub });
+      setPending(null);
+    };
+
     return (
       <article key={s.key} className={`tc-card ${s.type === "Lab" ? "lab" : ""}`}>
         <div className="tc-head-row"><b className="tc-type">{s.type}</b><time>{s.at}</time></div>
@@ -42,24 +85,34 @@ export default function Substitutes() {
         <p>👤 {s.who}{s.sub && ` (for ${s.teacher})`}</p>
         <div className="tc-foot">
           <span className={`tc-status ${s.status.replace(" ", "")}`}>{s.sub ? "Substituted" : s.status}</span>
-          {s.status === "Not marked" && s.on >= today && (
+          {past && <p>🔒 Time passed, no changes allowed</p>}
+          {open && (
             <div className="tc-acts">
               {asked ? (
                 <>
                   <p>Requested: {asked}</p>
-                  <button className="ok" onClick={() => {
-                    if (!free(s).some((u) => u.name === asked)) return alert("That teacher is now busy. Reject the request.");
-                    save(s, "Substitute approved", { sub: asked, request: undefined });
-                  }}>Approve</button>
-                  <button onClick={() => save(s, "Substitute rejected", { request: undefined })}>Reject</button>
+                  <button className="ok" onClick={accept}>Accept</button>
+                  <button onClick={reject}>Reject</button>
+                </>
+              ) : confirming ? (
+                <>
+                  <p>
+                    {!confirming.sub ? `Remove ${s.sub} as substitute?`
+                      : s.sub ? `Change substitute from ${s.sub} to ${confirming.sub}?`
+                      : `Assign ${confirming.sub} as substitute?`}
+                  </p>
+                  <button className="ok" onClick={yes}>Yes</button>
+                  <button onClick={() => setPending(null)}>No</button>
                 </>
               ) : (
-                <select aria-label={`Substitute for ${s.subject}`} value="" onChange={(e) => save(s, `Substitute ${e.target.value}`, { sub: e.target.value })}>
-                  <option value="" disabled>Assign substitute…</option>
-                  {free(s).map((u) => <option key={u.name}>{u.name}</option>)}
-                </select>
+                <>
+                  <select aria-label={`Substitute for ${s.subject}`} value="" onChange={(e) => { if (!locked(s)) setPending({ key: s.key, sub: e.target.value }); }}>
+                    <option value="" disabled>{s.sub ? "Change substitute…" : "Assign substitute…"}</option>
+                    {free(s).map((u) => <option key={u.name}>{u.name}</option>)}
+                  </select>
+                  {s.sub && <button onClick={() => { if (!locked(s)) setPending({ key: s.key }); }}>Remove</button>}
+                </>
               )}
-              {s.sub && <button onClick={() => save(s, "Substitute removed", { sub: undefined })}>Remove</button>}
             </div>
           )}
         </div>
