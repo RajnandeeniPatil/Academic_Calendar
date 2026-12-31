@@ -17,11 +17,12 @@ export default function LiveToday() {
   const { data, user, today } = useStore();
   const [year, setYear] = useState(1);
   const [division, setDivision] = useState("A");
+  const [all, setAll] = useState(false);
   const term = sessions(data, TERM.from, TERM.to).filter((s) => s.school === user.school);
   const l = term.filter((s) => {
     const div = divisionOf(s.program);
     // a class with no division is for the whole batch
-    return s.on === today && yearOf(s.program) === year && (!div || div === division);
+    return s.on === today && (all || (yearOf(s.program) === year && (!div || div === division)));
   });
   return (
     <div className="tc tc-live">
@@ -31,10 +32,11 @@ export default function LiveToday() {
           <p>{DAYS[weekday(today)]}, {today}</p>
         </div>
         <div className="tc-box">
-          <select aria-label="Year" value={year} onChange={(e) => { setYear(Number(e.target.value)); setDivision("A"); }}>
+          <button className={all ? "on" : ""} onClick={() => setAll(!all)}>All</button>
+          <select aria-label="Year" value={year} onChange={(e) => { setAll(false); setYear(Number(e.target.value)); setDivision("A"); }}>
             {YEARS.map((y, i) => <option key={y} value={i + 1}>{y}</option>)}
           </select>
-          <select aria-label="Division" value={division} onChange={(e) => setDivision(e.target.value)}>
+          <select aria-label="Division" value={division} onChange={(e) => { setAll(false); setDivision(e.target.value); }}>
             {DIVISIONS[year - 1].map((d) => <option key={d} value={d}>Division {d}</option>)}
           </select>
         </div>
