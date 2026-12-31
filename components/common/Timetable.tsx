@@ -166,12 +166,13 @@ export default function Timetable() {
     setSaving(false);
   };
 
-  const openScheduleModal = (dateStr: string, start: string) => {
+  const openScheduleModal = (dateStr: string, start: string, roomOverride?: string) => {
     if (!isHod) return;
     const defaultSubject = deptSubjects[0] ?? "";
     const defaultTeacher = deptTeachers[0] ?? "";
     const defaultProgram = programFilter || deptPrograms[0] || "";
     const defaultRoom =
+      roomOverride ||
       room ||
       deptSlots.find((s) => !defaultProgram || s.program === defaultProgram)?.room ||
       rooms[0]?.code ||
@@ -328,11 +329,36 @@ export default function Timetable() {
     }
   };
 
+  const freeRoomsAt = (d: string, p: string) => {
+    const isHoliday = data.items.some((i) => i.kind === "Holiday" && i.date === d);
+    if (isHoliday) return [];
+    return rooms.filter(
+      (r) =>
+        !campus.some(
+          (s) =>
+            s.status !== "Cancelled" &&
+            s.on === d &&
+            s.room === r.code &&
+            overlapsTime(
+              p,
+              defaultEnd(p),
+              s.at,
+              s.end && s.end > s.at ? s.end : defaultEnd(s.at),
+            ),
+        ),
+    );
+  };
+
+  const freeSlotsCount = days.reduce(
+    (sum, d) => sum + PERIODS.reduce((rowSum, p) => rowSum + freeRoomsAt(d, p).length, 0),
+    0,
+  );
+
   return (
     <>
       <div className="bar noprint">
         <Tabs
-          list={["Rooms", "Free slots", "Overlaps", "Dean workload", "Faculty workload"]}
+          list={["Rooms", "Free slots", "Overlaps", "Faculty workload"]}
           value={view}
           onPick={setView}
         />
@@ -419,11 +445,23 @@ export default function Timetable() {
       )}
 
       <div className="panel bar">
-        <progress value={booked} max={capacity || 1} />
-        <span>
-          <b>{booked}</b> of {capacity} periods booked · <b className="red">{bad.length}</b> classes clashing
-          {isHod && " · Click any empty slot to schedule a lecture"}
-        </span>
+        {view === "Free slots" ? (
+          <>
+            <progress value={freeSlotsCount} max={capacity || 1} />
+            <span>
+              <b>{freeSlotsCount}</b> of {capacity} room-periods available
+              {isHod && " · Click any free room to schedule a lecture"}
+            </span>
+          </>
+        ) : (
+          <>
+            <progress value={booked} max={capacity || 1} />
+            <span>
+              <b>{booked}</b> of {capacity} periods booked · <b className="red">{bad.length}</b> classes clashing
+              {isHod && " · Click any empty slot to schedule a lecture"}
+            </span>
+          </>
+        )}
         <button className="right noprint" onClick={() => window.print()}>
           Export PDF
         </button>
@@ -541,33 +579,91 @@ export default function Timetable() {
       )}
 
       {view === "Free slots" && (
-        <Table
-          head={["Day", "Time", "Free rooms"]}
-          rows={days.flatMap((d) =>
-            PERIODS.map((p) => [
-              `${DAYS[weekday(d)]} ${d}`,
-              p,
-              rooms
-                .filter(
-                  (r) =>
-                    !campus.some(
-                      (s) =>
-                        s.status !== "Cancelled" &&
-                        s.on === d &&
-                        s.room === r.code &&
-                        overlapsTime(
-                          p,
-                          defaultEnd(p),
-                          s.at,
-                          s.end && s.end > s.at ? s.end : defaultEnd(s.at),
-                        ),
-                    ),
-                )
-                .map((r) => r.code)
-                .join(", ") || "None",
-            ]),
-          )}
-        />
+        <div className="scroll">
+          <table className="grid">
+            <thead>
+              <tr>
+                <th>Time</th>
+                {days.map((d) => {
+                  const holidayItem = data.items.find((i) => i.kind === "Holiday" && i.date === d);
+                  return (
+                    <th key={d} className={d === today ? "today" : ""}>
+                      {DAYS[weekday(d)]}
+                      <br />
+                      <small>{d.slice(5)}</small>
+                      {holidayItem && (
+                        <>
+                          <br />
+                          <small className="red">{holidayItem.title}</small>
+                        </>
+                      )}
+                    </th>
+                  );
+                })}
+              </tr>
+            </thead>
+            <tbody>
+              {PERIODS.map((p) => (
+                <tr key={p}>
+                  <th>{p}</th>
+                  {days.map((d) => {
+                    const holidayItem = data.items.find((i) => i.kind === "Holiday" && i.date === d);
+                    const available = freeRoomsAt(d, p);
+                    const endLabel = defaultEnd(p);
+                    return (
+                      <td key={d} className="tt-cell">
+                        {holidayItem ? (
+                          <div className="tt-free-empty">Holiday: {holidayItem.title}</div>
+                        ) : available.length === 0 ? (
+                          <div className="tt-free-empty">All rooms booked</div>
+                        ) : (
+                          <div className="tt-free-grid">
+                            {available.map((r) =>
+                              isHod ? (
+                                <button
+                                  key={r.code}
+                                  type="button"
+                                  className="tt-card tt-free-card"
+                                  onClick={() => openScheduleModal(d, p, r.code)}
+                                >
+                                  <span className="tt-card-top">
+                                    <span className="tt-free-pill">Available</span>
+                                    <span className="tt-time">
+                                      {p}–{endLabel}
+                                    </span>
+                                  </span>
+                                  <span className="tt-subj">Room {r.code}</span>
+                                  <span className="tt-prog">{r.name}</span>
+                                  <span className="tt-meta">
+                                    <span>{r.building}</span>
+                                  </span>
+                                </button>
+                              ) : (
+                                <div key={r.code} className="tt-card tt-free-card tt-free-static">
+                                  <span className="tt-card-top">
+                                    <span className="tt-free-pill">Available</span>
+                                    <span className="tt-time">
+                                      {p}–{endLabel}
+                                    </span>
+                                  </span>
+                                  <span className="tt-subj">Room {r.code}</span>
+                                  <span className="tt-prog">{r.name}</span>
+                                  <span className="tt-meta">
+                                    <span>{r.building}</span>
+                                  </span>
+                                </div>
+                              ),
+                            )}
+                          </div>
+                        )}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
 
       {view === "Overlaps" && (
@@ -576,13 +672,6 @@ export default function Timetable() {
           rows={bad.map((s) => [s.on, s.at, s.room, `${s.subject}, ${s.program}`, s.who])}
         />
       )}
-
-      {view === "Dean workload" &&
-        work(
-          data.users
-            .filter((u) => u.dean && (!isHod || u.school === user.school))
-            .map((u) => u.name),
-        )}
 
       {view === "Faculty workload" && work()}
 

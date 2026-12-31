@@ -187,6 +187,45 @@
   color: #b45309;
 }
 
+.tt-free-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 6px;
+}
+
+.tt-card.tt-free-card {
+  margin: 0;
+  border-left-color: #196b51;
+  background: #ffffff;
+}
+
+.tt-card.tt-free-card.tt-free-static {
+  cursor: default;
+}
+
+.tt-card.tt-free-card.tt-free-static:hover {
+  box-shadow: none;
+  border-color: #dfe3ea;
+}
+
+.tt-free-pill {
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-weight: 600;
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.tt-free-empty {
+  padding: 10px 8px;
+  border-radius: 8px;
+  border: 1px dashed #e2e8f0;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+}
+
 /* Modal */
 .tt-backdrop {
   position: fixed;

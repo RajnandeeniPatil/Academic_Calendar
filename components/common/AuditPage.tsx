@@ -110,7 +110,7 @@ function cleanDisplayTitle(text: string): string {
 }
 
 export default function AuditPage() {
-  const { data, user, update } = useStore();
+  const { data, allData, user, update } = useStore();
   const canLogAudit = user.role !== "Professor";
 
   const [categoryFilter, setCategoryFilter] = useState("all");
@@ -163,14 +163,14 @@ export default function AuditPage() {
   const userMaps = useMemo(() => {
     const schoolMap: Record<string, string> = {};
     const roleMap: Record<string, string> = {};
-    for (const u of data.users) {
+    for (const u of allData.users) {
       schoolMap[u.name] = u.school;
       roleMap[u.name] = u.dean ? `Dean · ${u.role}` : u.role;
     }
     return { schoolMap, roleMap };
-  }, [data.users]);
+  }, [allData.users]);
 
-  const knownSchools = useMemo(() => uniq(data.slots.map((s) => s.school)), [data.slots]);
+  const knownSchools = useMemo(() => uniq(allData.slots.map((s) => s.school)), [allData.slots]);
 
   const rows = useMemo<AuditRow[]>(() => {
     return data.audit.map((entry, idx) => {
@@ -510,7 +510,18 @@ export default function AuditPage() {
                         }}
                       >
                         <td>
-                          <span className="syl-subj-name">{row.title}</span>
+                          {(() => {
+                            const sep = row.title.indexOf(": ");
+                            if (sep > 0 && sep < 40) {
+                              return (
+                                <>
+                                  <span className="syl-class-name">{row.title.slice(0, sep)}</span>
+                                  <span className="syl-subj-meta">{row.title.slice(sep + 2)}</span>
+                                </>
+                              );
+                            }
+                            return <span className="syl-class-name">{row.title}</span>;
+                          })()}
                         </td>
                         <td>
                           <span className="syl-badge info">{row.category}</span>
