@@ -7,7 +7,7 @@ import Approvals from "./Approvals";
 
 // Connects the Approvals screen to the store
 export default function ApprovalsTab() {
-  const { data, user, update } = useStore();
+  const { data, allData, user, update } = useStore();
   const list = sessions(data, TERM.from, TERM.to).filter((s) => s.school === user.school && s.request);
   const decide = (s: Session, ok: boolean) =>
     update(
@@ -27,7 +27,7 @@ export default function ApprovalsTab() {
       };
     if (
       c.action !== "Cancel" &&
-      sessions(data, next.on, next.on).some((o) => clashes(next, o))
+      sessions(allData, next.on, next.on).some((o) => clashes(next, o))
     )
       return alert("This now clashes. Reject it instead.");
     decide(s, true);

@@ -6,7 +6,7 @@ import { ClassCard } from "../shared/ClassCard";
 import { Select, Table, Tabs } from "../shared/ui";
 
 export default function Timetable() {
-  const { data, today } = useStore();
+  const { data, allData, today } = useStore();
   const [view, setView] = useState("Rooms");
   const [week, setWeek] = useState(() => add(today, -((weekday(today) + 6) % 7)));
   const [oneDay, setOneDay] = useState("");
@@ -15,12 +15,13 @@ export default function Timetable() {
   const [room, setRoom] = useState(data.rooms[0]?.code ?? "");
 
   const all = sessions(data, week, add(week, 5));
+  const campus = sessions(allData, week, add(week, 5));
   const rooms = data.rooms.filter(r => (!building || r.building === building) && (!room || r.code === room));
   const list = all.filter(s => s.status !== "Cancelled" && (!school || s.school === school) && rooms.some(r => r.code === s.room));
   const week6 = [0, 1, 2, 3, 4, 5].map(i => add(week, i));
   const days = oneDay && week6.includes(oneDay) ? [oneDay] : week6.filter((d, i) => i < 5 || list.some(s => s.on === d));
   const shown = list.filter(s => days.includes(s.on));
-  const bad = shown.filter(s => all.some(o => clashes(s, o)));
+  const bad = shown.filter(s => campus.some(o => clashes(s, o)));
   const booked = new Set(shown.map(s => s.on + s.at + s.room)).size;
   const capacity = days.length * PERIODS.length * rooms.length;
   const work = (only?: string[]) => <Table head={["Faculty", "Periods", "Labs", "Completed"]}
@@ -57,7 +58,7 @@ export default function Timetable() {
         <td key={d}>{shown.filter(s => s.on === d && s.at === p).map(s => <ClassCard key={s.key} s={s} readOnly clash={bad.includes(s)} />)}</td>)}</tr>)}</tbody>
     </table></div>}
     {view === "Free slots" && <Table head={["Day", "Time", "Free rooms"]} rows={days.flatMap(d => PERIODS.map(p =>
-      [`${DAYS[weekday(d)]} ${d}`, p, rooms.filter(r => !all.some(s => s.status !== "Cancelled" && s.on === d && s.at === p && s.room === r.code)).map(r => r.code).join(", ") || "None"]))} />}
+      [`${DAYS[weekday(d)]} ${d}`, p, rooms.filter(r => !campus.some(s => s.status !== "Cancelled" && s.on === d && s.at === p && s.room === r.code)).map(r => r.code).join(", ") || "None"]))} />}
     {view === "Overlaps" && <Table head={["Date", "Time", "Room", "Class", "Faculty"]} rows={bad.map(s => [s.on, s.at, s.room, `${s.subject}, ${s.program}`, s.who])} />}
     {view === "Dean workload" && work(data.users.filter(u => u.dean).map(u => u.name))}
     {view === "Faculty workload" && work()}

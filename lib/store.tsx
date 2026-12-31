@@ -30,9 +30,24 @@ export const clashes = (a: Session, b: Session) =>
   a.key !== b.key && a.on === b.on && a.at === b.at && a.status !== "Cancelled" && b.status !== "Cancelled" &&
   (a.room === b.room || a.who === b.who || (a.school === b.school && a.program === b.program));
 
-type Ctx = { data: Data; user: User; today: string; setUser: (u: User) => void; update: (text: string, fn: (d: Data) => void) => void; reset: () => void };
+type Ctx = { data: Data; allData: Data; user: User; today: string; setUser: (u: User) => void; update: (text: string, fn: (d: Data) => void) => void; reset: () => void };
 const Store = createContext<Ctx | null>(null);
 export const useStore = () => useContext(Store)!;
+/** An HOD only gets their own department. Rooms and calendar items are campus-wide. */
+function scope(d: Data, user: User): Data {
+  if (user.role !== "HOD") return d;
+  const slots = d.slots.filter(s => s.school === user.school);
+  const users = d.users.filter(u => u.school === user.school);
+  const ids = new Set(slots.map(s => s.id));
+  const names = new Set(users.map(u => u.name));
+  return {
+    ...d,
+    slots,
+    users,
+    records: Object.fromEntries(Object.entries(d.records).filter(([k]) => ids.has(k.split("|")[0]))),
+    audit: d.audit.filter(a => names.has(a.by)),
+  };
+}
 const KEY = "academic-dashboard-v1";
 
 /** Deterministic FNV-1a hash of the seed so stale localStorage resets when lib/data.ts changes. */
@@ -82,5 +97,5 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     next.audit.unshift({ time: new Date().toLocaleString(), by: user.name, text });
     return next;
   });
-  return <Store.Provider value={{ data, user, setUser, update, today: iso(new Date()), reset: () => setData(seed) }}>{children}</Store.Provider>;
+  return <Store.Provider value={{ data: scope(data, user), allData: data, user, setUser, update, today: iso(new Date()), reset: () => setData(seed) }}>{children}</Store.Provider>;
 }
