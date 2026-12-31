@@ -6,13 +6,13 @@ import type { Rec, Session } from "@/lib/types";
 import "../shared/TeacherCalendar.css";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
-const YEARS = ["1st Year", "2nd Year", "3rd Year", "4th Year"];
+const YEARS = ["1st Year", "2nd Year"];
 // "B.Tech AIDS Sem V Div A" -> 3rd Year, Division A
 const yearOf = (p: string) => YEARS[Math.floor(ROMAN.indexOf(p.match(/Sem ([IVX]+)/)?.[1] ?? "") / 2)];
 const divOf = (p: string) => p.match(/Div ([A-Z])/)?.[1];
 
 export default function Substitutes() {
-  const { data, user, today, update } = useStore();
+  const { data, allData, user, today, update } = useStore();
   const [date, setDate] = useState(weekday(today) === 0 ? add(today, 1) : today);
   const [year, setYear] = useState("");
   const [div, setDiv] = useState("");
@@ -29,7 +29,7 @@ export default function Substitutes() {
       d.records[s.key] = { ...(d.records[s.key] ?? { status: "Not marked" }), ...change };
     });
   const free = (s: Session) =>
-    data.users.filter((u) => u.role === "Professor" && u.name !== s.who && !day.some((o) => o.at === s.at && o.who === u.name && o.status !== "Cancelled"));
+    data.users.filter((u) => u.role === "Professor" && u.name !== s.who && !sessions(allData, date, date).some((o) => o.at === s.at && o.who === u.name && o.status !== "Cancelled"));
 
   const card = (s: Session) => {
     const asked = s.request?.action === "Sub" ? s.request.sub : undefined;
