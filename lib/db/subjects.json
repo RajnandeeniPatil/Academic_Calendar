@@ -1,0 +1,182 @@
+[
+  {
+    "id": "SUB-001",
+    "department_id": "DEP-001",
+    "code": "MCA101",
+    "name": "Data Structures & Algorithms",
+    "short_name": "DSA",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-002",
+    "department_id": "DEP-001",
+    "code": "MCA102",
+    "name": "Database Management Systems",
+    "short_name": "DBMS",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-003",
+    "department_id": "DEP-001",
+    "code": "MCA103L",
+    "name": "Python Programming Lab",
+    "short_name": "PYL",
+    "category": "Lab",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-004",
+    "department_id": "DEP-001",
+    "code": "MCA301",
+    "name": "Cloud Computing",
+    "short_name": "CC",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-005",
+    "department_id": "DEP-001",
+    "code": "MCA302L",
+    "name": "Full Stack Web Lab",
+    "short_name": "FSWL",
+    "category": "Lab",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-006",
+    "department_id": "DEP-002",
+    "code": "MBA101",
+    "name": "Financial Management",
+    "short_name": "FM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-007",
+    "department_id": "DEP-002",
+    "code": "MBA102",
+    "name": "Marketing Management",
+    "short_name": "MM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-008",
+    "department_id": "DEP-002",
+    "code": "MBA301",
+    "name": "Business Analytics",
+    "short_name": "BA",
+    "category": "Theory",
+    "is_elective": true
+  },
+  {
+    "id": "SUB-009",
+    "department_id": "DEP-001",
+    "code": "MCA104",
+    "name": "Operating Systems",
+    "short_name": "OS",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-010",
+    "department_id": "DEP-001",
+    "code": "MCA105",
+    "name": "Computer Networks",
+    "short_name": "CN",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-011",
+    "department_id": "DEP-001",
+    "code": "MCA303",
+    "name": "Software Testing",
+    "short_name": "ST",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-012",
+    "department_id": "DEP-001",
+    "code": "MCA304",
+    "name": "Machine Learning",
+    "short_name": "ML",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-013",
+    "department_id": "DEP-001",
+    "code": "MCA305",
+    "name": "Information Security",
+    "short_name": "IS",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-014",
+    "department_id": "DEP-002",
+    "code": "MBA103",
+    "name": "Organisational Behaviour",
+    "short_name": "OB",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-015",
+    "department_id": "DEP-002",
+    "code": "MBA104",
+    "name": "Managerial Economics",
+    "short_name": "ME",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-016",
+    "department_id": "DEP-002",
+    "code": "MBA105",
+    "name": "Accounting for Managers",
+    "short_name": "AFM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-017",
+    "department_id": "DEP-002",
+    "code": "MBA302",
+    "name": "Strategic Management",
+    "short_name": "SM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-018",
+    "department_id": "DEP-002",
+    "code": "MBA303",
+    "name": "Human Resource Management",
+    "short_name": "HRM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-019",
+    "department_id": "DEP-002",
+    "code": "MBA304",
+    "name": "Operations Management",
+    "short_name": "OM",
+    "category": "Theory",
+    "is_elective": false
+  },
+  {
+    "id": "SUB-020",
+    "department_id": "DEP-002",
+    "code": "MBA305",
+    "name": "Digital Marketing",
+    "short_name": "DM",
+    "category": "Theory",
+    "is_elective": false
+  }
+]

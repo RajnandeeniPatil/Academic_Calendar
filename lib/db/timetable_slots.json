@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "SLT-001",
+    "batch_subject_id": "BSB-003",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-002",
+    "batch_subject_id": "BSB-009",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-003",
+    "batch_subject_id": "BSB-013",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-004",
+    "batch_subject_id": "BSB-019",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-005",
+    "batch_subject_id": "BSB-025",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-006",
+    "batch_subject_id": "BSB-028",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-007",
+    "batch_subject_id": "BSB-031",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-008",
+    "batch_subject_id": "BSB-036",
+    "day_of_week": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-009",
+    "batch_subject_id": "BSB-003",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-010",
+    "batch_subject_id": "BSB-006",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-011",
+    "batch_subject_id": "BSB-011",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-012",
+    "batch_subject_id": "BSB-020",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-013",
+    "batch_subject_id": "BSB-024",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-014",
+    "batch_subject_id": "BSB-030",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-015",
+    "batch_subject_id": "BSB-035",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-016",
+    "batch_subject_id": "BSB-037",
+    "day_of_week": 1,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-017",
+    "batch_subject_id": "BSB-014",
+    "day_of_week": 1,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-018",
+    "batch_subject_id": "BSB-018",
+    "day_of_week": 1,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-019",
+    "batch_subject_id": "BSB-039",
+    "day_of_week": 1,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-020",
+    "batch_subject_id": "BSB-004",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-021",
+    "batch_subject_id": "BSB-008",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-022",
+    "batch_subject_id": "BSB-013",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-023",
+    "batch_subject_id": "BSB-020",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-024",
+    "batch_subject_id": "BSB-023",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-025",
+    "batch_subject_id": "BSB-029",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-026",
+    "batch_subject_id": "BSB-031",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-027",
+    "batch_subject_id": "BSB-036",
+    "day_of_week": 2,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-028",
+    "batch_subject_id": "BSB-005",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-029",
+    "batch_subject_id": "BSB-009",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-030",
+    "batch_subject_id": "BSB-011",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-031",
+    "batch_subject_id": "BSB-016",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-032",
+    "batch_subject_id": "BSB-023",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-033",
+    "batch_subject_id": "BSB-028",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-034",
+    "batch_subject_id": "BSB-035",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-035",
+    "batch_subject_id": "BSB-037",
+    "day_of_week": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-036",
+    "batch_subject_id": "BSB-014",
+    "day_of_week": 2,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-037",
+    "batch_subject_id": "BSB-018",
+    "day_of_week": 2,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-038",
+    "batch_subject_id": "BSB-022",
+    "day_of_week": 2,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-039",
+    "batch_subject_id": "BSB-039",
+    "day_of_week": 2,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-040",
+    "batch_subject_id": "BSB-005",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-041",
+    "batch_subject_id": "BSB-009",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-042",
+    "batch_subject_id": "BSB-013",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-043",
+    "batch_subject_id": "BSB-017",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-044",
+    "batch_subject_id": "BSB-021",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-045",
+    "batch_subject_id": "BSB-026",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-046",
+    "batch_subject_id": "BSB-031",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-047",
+    "batch_subject_id": "BSB-038",
+    "day_of_week": 3,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-048",
+    "batch_subject_id": "BSB-001",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-049",
+    "batch_subject_id": "BSB-010",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-050",
+    "batch_subject_id": "BSB-011",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-051",
+    "batch_subject_id": "BSB-016",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-052",
+    "batch_subject_id": "BSB-024",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-053",
+    "batch_subject_id": "BSB-029",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-054",
+    "batch_subject_id": "BSB-035",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-055",
+    "batch_subject_id": "BSB-037",
+    "day_of_week": 3,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-056",
+    "batch_subject_id": "BSB-006",
+    "day_of_week": 3,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-057",
+    "batch_subject_id": "BSB-014",
+    "day_of_week": 3,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-058",
+    "batch_subject_id": "BSB-018",
+    "day_of_week": 3,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-059",
+    "batch_subject_id": "BSB-030",
+    "day_of_week": 3,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-060",
+    "batch_subject_id": "BSB-032",
+    "day_of_week": 3,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-061",
+    "batch_subject_id": "BSB-002",
+    "day_of_week": 3,
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-062",
+    "batch_subject_id": "BSB-004",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-063",
+    "batch_subject_id": "BSB-007",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-064",
+    "batch_subject_id": "BSB-012",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-065",
+    "batch_subject_id": "BSB-019",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-066",
+    "batch_subject_id": "BSB-021",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-067",
+    "batch_subject_id": "BSB-028",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-068",
+    "batch_subject_id": "BSB-033",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-069",
+    "batch_subject_id": "BSB-036",
+    "day_of_week": 4,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-070",
+    "batch_subject_id": "BSB-001",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-071",
+    "batch_subject_id": "BSB-007",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-072",
+    "batch_subject_id": "BSB-015",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-073",
+    "batch_subject_id": "BSB-024",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-074",
+    "batch_subject_id": "BSB-026",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-075",
+    "batch_subject_id": "BSB-034",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-076",
+    "batch_subject_id": "BSB-040",
+    "day_of_week": 4,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-077",
+    "batch_subject_id": "BSB-010",
+    "day_of_week": 4,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-078",
+    "batch_subject_id": "BSB-017",
+    "day_of_week": 4,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-079",
+    "batch_subject_id": "BSB-022",
+    "day_of_week": 4,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-080",
+    "batch_subject_id": "BSB-032",
+    "day_of_week": 4,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-081",
+    "batch_subject_id": "BSB-001",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-082",
+    "batch_subject_id": "BSB-008",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-083",
+    "batch_subject_id": "BSB-012",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-084",
+    "batch_subject_id": "BSB-016",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-085",
+    "batch_subject_id": "BSB-025",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-086",
+    "batch_subject_id": "BSB-027",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-087",
+    "batch_subject_id": "BSB-033",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-088",
+    "batch_subject_id": "BSB-038",
+    "day_of_week": 5,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-089",
+    "batch_subject_id": "BSB-005",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-090",
+    "batch_subject_id": "BSB-006",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-091",
+    "batch_subject_id": "BSB-015",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-092",
+    "batch_subject_id": "BSB-027",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-002",
+    "session_type": "Lab",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-093",
+    "batch_subject_id": "BSB-034",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-094",
+    "batch_subject_id": "BSB-040",
+    "day_of_week": 5,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-095",
+    "batch_subject_id": "BSB-020",
+    "day_of_week": 5,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-096",
+    "batch_subject_id": "BSB-022",
+    "day_of_week": 5,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-097",
+    "batch_subject_id": "BSB-032",
+    "day_of_week": 5,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-098",
+    "batch_subject_id": "BSB-002",
+    "day_of_week": 5,
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-099",
+    "batch_subject_id": "BSB-004",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-100",
+    "batch_subject_id": "BSB-008",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-101",
+    "batch_subject_id": "BSB-012",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-102",
+    "batch_subject_id": "BSB-019",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-103",
+    "batch_subject_id": "BSB-021",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-104",
+    "batch_subject_id": "BSB-026",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-105",
+    "batch_subject_id": "BSB-033",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-106",
+    "batch_subject_id": "BSB-038",
+    "day_of_week": 6,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-107",
+    "batch_subject_id": "BSB-002",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-001",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-108",
+    "batch_subject_id": "BSB-010",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-004",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-109",
+    "batch_subject_id": "BSB-015",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-003",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-110",
+    "batch_subject_id": "BSB-025",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-005",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-111",
+    "batch_subject_id": "BSB-029",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-112",
+    "batch_subject_id": "BSB-034",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-009",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-113",
+    "batch_subject_id": "BSB-040",
+    "day_of_week": 6,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-114",
+    "batch_subject_id": "BSB-017",
+    "day_of_week": 6,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-008",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-115",
+    "batch_subject_id": "BSB-030",
+    "day_of_week": 6,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-006",
+    "session_type": "Lecture",
+    "mode": "offline"
+  },
+  {
+    "id": "SLT-116",
+    "batch_subject_id": "BSB-039",
+    "day_of_week": 6,
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "room_id": "RM-010",
+    "session_type": "Lecture",
+    "mode": "offline"
+  }
+]

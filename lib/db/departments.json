@@ -1,0 +1,16 @@
+[
+  {
+    "id": "DEP-001",
+    "campus_id": "CMP-001",
+    "name": "MCA",
+    "full_name": "Master of Computer Applications",
+    "syllabus_pattern": "2024"
+  },
+  {
+    "id": "DEP-002",
+    "campus_id": "CMP-001",
+    "name": "MBA",
+    "full_name": "Master of Business Administration",
+    "syllabus_pattern": "2024"
+  }
+]
