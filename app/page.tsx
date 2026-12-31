@@ -27,7 +27,14 @@ function Dashboard() {
       <h1>Academic Dashboard</h1>
       <nav>{tabs.map(t => <button key={t} className={t === tab ? "on" : ""} onClick={() => setTab(t)}>{t}</button>)}</nav>
       <select aria-label="View as" value={user.name} onChange={e => setUser(allData.users.find(u => u.name === e.target.value)!)}>
-        {allData.users.map(u => <option key={u.name} value={u.name}>{u.name} ({u.role})</option>)}
+        {allData.users.filter(u => !u.school).map(u => <option key={u.name} value={u.name}>{u.name} ({u.role})</option>)}
+    {[...new Set(allData.users.map(u => u.school).filter(Boolean))].map(dept => (
+      <optgroup key={dept} label={`${dept} department`}>
+        {allData.users.filter(u => u.school === dept)
+          .sort((a, b) => Number(b.role === "HOD") - Number(a.role === "HOD"))
+          .map(u => <option key={u.name} value={u.name}>{u.name} ({u.role})</option>)}
+      </optgroup>
+    ))}
       </select>
     </header>
     <main key={user.name}>
