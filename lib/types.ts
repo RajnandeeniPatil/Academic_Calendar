@@ -7,7 +7,9 @@ export type Slot = {
   subject: string;
   type: "Lecture" | "Lab";
   day: number;
+  date?: string;
   start: string;
+  end?: string;
   room: string;
   teacher: string;
 };
