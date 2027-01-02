@@ -29,6 +29,11 @@ export function ClassCard({
   const [form, setForm] = useState("");
   const [a, setA] = useState("");
   const [b, setB] = useState("");
+  const events = data.items.filter((i) => i.date === s.on && i.kind !== "Holiday");
+const alerts = events.map((i) => (
+  <div key={i.id} className="red">⚠ {i.kind}: {i.title}</div>
+));
+  const [now] = useState(() => Date.now());
   const label = `${s.subject}, ${s.program}, ${s.on} ${s.at}`;
   const set = (text: string, patch: Partial<Rec>) =>
     update(`${text}: ${label}`, (d) => {
@@ -202,7 +207,7 @@ export function ClassCard({
 
   if (fancy) {
     const begins = new Date(`${s.on}T${s.at}`).getTime();
-    const status = s.status !== "Not marked" ? s.status : Date.now() < begins ? "Upcoming" : "Not marked";
+    const status = s.status !== "Not marked" ? s.status : now < begins ? "Upcoming" : "Not marked";
     return (
       <article className={`tc-card ${s.type === "Lab" ? "lab" : ""} ${clash ? "clash" : ""}`}>
         <div className="tc-head-row">
@@ -212,6 +217,7 @@ export function ClassCard({
         <h4>{s.subject}</h4>
         <p>{s.program}</p>
         <p>📍 Room {s.room}</p>
+        {alerts}
         <p>👤 {s.who}{s.sub && " (substitute)"}</p>
         <div className="tc-foot">
           <span className={`tc-status ${status.replace(" ", "")}`}>{status}</span>
@@ -230,6 +236,7 @@ export function ClassCard({
     >
       <b>{s.subject}</b> {s.type === "Lab" && <em>LAB</em>}
       <div className="red">{s.program}</div>
+      {alerts}
       <div>
         {s.who}
         {s.sub && " (substitute)"}

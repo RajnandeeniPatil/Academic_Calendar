@@ -468,15 +468,44 @@ export default function Timetable() {
                     {DAYS[weekday(d)]}
                     <br />
                     <small>{d.slice(5)}</small>
+                      {data.items.filter((i) => i.date === d).map((i) => (
+                      <div key={i.id}>
+                        <small className="red">{i.kind}: {i.title}</small>
+                      </div>
+                    ))}
                   </th>
                 ))}
               </tr>
             </thead>
             <tbody>
-              {PERIODS.map((p) => (
+           {PERIODS.map((p, i) => (
                 <tr key={p}>
                   <th>{p}</th>
                   {days.map((d) => {
+                    const dayEvents = data.items.filter(
+                          (e) => e.kind === "Event" && e.date === d,
+                        );
+                        if (dayEvents.length > 0) {
+                          // one combined cell for the whole day
+                          if (i > 0) return null;
+                          return (
+                            <td
+                              key={d}
+                              rowSpan={PERIODS.length}
+                              style={{ background: "#eef2ff", textAlign: "center", verticalAlign: "top", paddingTop: 24 }}
+                            >
+                              {dayEvents.map((e) => (
+                                <div key={e.id}>
+                                  <b>{e.title}</b>
+                                  <br />
+                                  <small>Full day event</small>
+                                  <br />
+                                  <small>{e.info}</small>
+                                </div>
+                              ))}
+                            </td>
+                          );
+                        }
                     const cellItems = shown.filter((s) => s.on === d && s.at === p);
                     const slotBlockedByFilter =
                       Boolean(programFilter && cellItems.some((s) => s.program === programFilter)) ||
@@ -574,22 +603,18 @@ export default function Timetable() {
             <thead>
               <tr>
                 <th>Time</th>
-                {days.map((d) => {
-                  const holidayItem = data.items.find((i) => i.kind === "Holiday" && i.date === d);
-                  return (
-                    <th key={d} className={d === today ? "today" : ""}>
-                      {DAYS[weekday(d)]}
-                      <br />
-                      <small>{d.slice(5)}</small>
-                      {holidayItem && (
-                        <>
-                          <br />
-                          <small className="red">{holidayItem.title}</small>
-                        </>
-                      )}
-                    </th>
-                  );
-                })}
+                {days.map((d) => (
+                  <th key={d} className={d === today ? "today" : ""}>
+                    {DAYS[weekday(d)]}
+                    <br />
+                    <small>{d.slice(5)}</small>
+                    {data.items.filter((i) => i.date === d).map((i) => (
+                      <div key={i.id}>
+                        <small className="red">{i.kind}: {i.title}</small>
+                      </div>
+                    ))}
+                  </th>
+                ))}
               </tr>
             </thead>
             <tbody>
