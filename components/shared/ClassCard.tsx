@@ -29,11 +29,6 @@ export function ClassCard({
   const [form, setForm] = useState("");
   const [a, setA] = useState("");
   const [b, setB] = useState("");
-  const events = data.items.filter((i) => i.date === s.on && i.kind !== "Holiday");
-const alerts = events.map((i) => (
-  <div key={i.id} className="red">⚠ {i.kind}: {i.title}</div>
-));
-  const [now] = useState(() => Date.now());
   const label = `${s.subject}, ${s.program}, ${s.on} ${s.at}`;
   const set = (text: string, patch: Partial<Rec>) =>
     update(`${text}: ${label}`, (d) => {
@@ -97,7 +92,9 @@ const alerts = events.map((i) => (
         )
           return alert("Choose a working day in the term");
         if (
-          sessions(allData, a, a).some((o) => clashes({ ...s, on: a, at: b }, o))
+          sessions(allData, a, a).some((o) =>
+            clashes({ ...s, on: a, at: b }, o),
+          )
         )
           return alert("Room, faculty or class is busy then");
       }
@@ -113,12 +110,17 @@ const alerts = events.map((i) => (
       {!readOnly && s.status !== "Completed" && s.status !== "Cancelled" && (
         <div style={fancy ? { display: "contents" } : undefined}>
           {s.status === "Not marked" && s.on === today && (
-            <button className="go" onClick={() => set("Started", { status: "Started" })}>
+            <button
+              className="go"
+              onClick={() => set("Started", { status: "Started" })}
+            >
               ▶ Start
             </button>
           )}
           {s.on <= today && (
-            <button className="ok" onClick={() => open("Done")}>✓ Done</button>
+            <button className="ok" onClick={() => open("Done")}>
+              ✓ Done
+            </button>
           )}
           {s.status === "Not marked" &&
             ["Cancel", "Move", "Sub"].map((x) => (
@@ -207,9 +209,16 @@ const alerts = events.map((i) => (
 
   if (fancy) {
     const begins = new Date(`${s.on}T${s.at}`).getTime();
-    const status = s.status !== "Not marked" ? s.status : now < begins ? "Upcoming" : "Not marked";
+    const status =
+      s.status !== "Not marked"
+        ? s.status
+        : Date.now() < begins
+          ? "Upcoming"
+          : "Not marked";
     return (
-      <article className={`tc-card ${s.type === "Lab" ? "lab" : ""} ${clash ? "clash" : ""}`}>
+      <article
+        className={`tc-card ${s.type === "Lab" ? "lab" : ""} ${clash ? "clash" : ""}`}
+      >
         <div className="tc-head-row">
           <b className="tc-type">{s.type}</b>
           <time>{s.at}</time>
@@ -217,11 +226,22 @@ const alerts = events.map((i) => (
         <h4>{s.subject}</h4>
         <p>{s.program}</p>
         <p>📍 Room {s.room}</p>
-        {alerts}
-        <p>👤 {s.who}{s.sub && " (substitute)"}</p>
+        <p>
+          👤 {s.who}
+          {s.sub && " (substitute)"}
+        </p>
         <div className="tc-foot">
-          <span className={`tc-status ${status.replace(" ", "")}`}>{status}</span>
-          {s.total ? <p><b>{s.present}/{s.total}</b> present</p> : null}
+          <span className={`tc-status ${status.replace(" ", "")}`}>
+            {status}
+          </span>
+          {s.total ? (
+            <p>
+              <b>
+                {s.present}/{s.total}
+              </b>{" "}
+              present
+            </p>
+          ) : null}
           {s.request && <p>{s.request.action} awaiting HOD</p>}
           <div className="tc-acts">{actions}</div>
           {fields}
@@ -236,7 +256,6 @@ const alerts = events.map((i) => (
     >
       <b>{s.subject}</b> {s.type === "Lab" && <em>LAB</em>}
       <div className="red">{s.program}</div>
-      {alerts}
       <div>
         {s.who}
         {s.sub && " (substitute)"}
