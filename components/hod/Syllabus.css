@@ -880,7 +880,11 @@
   display: flex;
   flex-direction: column;
   color: #1b1b1f;
-  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  font-family:
+    "IBM Plex Sans",
+    system-ui,
+    -apple-system,
+    sans-serif;
 }
 
 .syl-modal * {
@@ -1059,7 +1063,10 @@
   font-size: 13.5px;
   line-height: 20px;
   font-weight: 500;
-  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+  transition:
+    background-color 120ms ease-out,
+    border-color 120ms ease-out,
+    color 120ms ease-out;
 }
 
 .syl-range-btn:hover {
